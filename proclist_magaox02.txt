@@ -1,5 +1,8 @@
 # proclist_magaox02.txt -- see proclist_magaox01.txt for the format caveat.
 
-xindiserver xis02
-magaoxMaths c02
-magaoxMaths d02
+###process-ID     Executable
+
+is02              xindiserver
+
+c02               minMaths
+d02               minMaths
