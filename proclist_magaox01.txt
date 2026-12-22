@@ -9,5 +9,7 @@
 
 is01              xindiserver
 
+safer_ground      safer_local
+
 a01               minMaths
 b01               minMaths

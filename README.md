@@ -7,9 +7,9 @@ determined by `MAGAOX_ROLE` selecting a `proclist_$MAGAOX_ROLE.txt`,
 not by directory structure.
 
 - `MAGAOX_ROLE=magaox01`: reads `proclist_magaox01.txt`, runs
-  `xis01` (xindiserver) + drivers `a01`, `b01`
+  `is01` (xindiserver) + drivers `a01`, `b01`
 - `MAGAOX_ROLE=magaox02`: reads `proclist_magaox02.txt`, runs
-  `xis02` (xindiserver) + drivers `c02`, `d02`
+  `is02` (xindiserver) + drivers `c02`, `d02`
 
 All four drivers are `magaoxMaths` app instances. `otherDevName` forms
 a cycle across both hosts:
@@ -19,8 +19,8 @@ a cycle across both hosts:
     b01 (magaox01)  --> d02 (magaox02)
     d02 (magaox02)  --> a01 (magaox01)
 
-**No cross-host INDI server connections here.** `xis01.conf`/
-`xis02.conf` each list only their own host's local drivers -- no
+**No cross-host INDI server connections here.** `is01.conf`/
+`is02.conf` each list only their own host's local drivers -- no
 `remote=` entry, no `sshTunnels.conf`. Linking the two hosts'
 otherDevName references to each other is the `safer` application's
 job (the INDI store-and-forward bridge project), not xindiserver's
