@@ -4,5 +4,7 @@
 
 is02              xindiserver
 
+safer_flight      safer_local
+
 c02               minMaths
 d02               minMaths
